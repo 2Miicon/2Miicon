@@ -12,26 +12,31 @@
 
 ---
 ### 👀 About me
-- Introducing: Hi, I'm Gus, a undergraduate student, studying in Thailand high school.
+- **Introducing**
+  Hi, I'm Gus, a undergraduate student, studying in Thailand high school.
 Personally, i believe Jesus is God, our Lord, and Saviour.
-- Passion: I'm interested in machine learning, data science and solving problems with theory & knowledge.
-- Study: I'm studying 5 main subjects
-  - Fundamental & Advanced Mathematics
+- **Passion**
+  I'm interested in machine learning, data science and solving problems with theory & knowledge.
+- **Study**
+  I'm focusing on 5 subjects, which are
   - Computer Science & Computer Engineering
+  - Fundamental & Advanced Mathematics
   - Data Science
-  - English
-- Language used
-  - Python
-  - SQL
-  - C and C++
-  - Arduino
-  - CSS
-  - JS or HTML
-  - Lua
+  - English & Languages
+- **Primary Programming Language**
+  - Python: Daily
+  - SQL: Daily
+  - C: Sometimes
+  - C++: Daily of depends on projects
+  - Arduino: Depends on projects 
+  - CSS: Sometimes 
+  - JS: Atleast once in a week
+  - HTML: Rarely
+  - Lua: Daily
 ---
 ### 🔬 Project
 - Working on answer and solve business problems from my family members.
-- Building predictive models and evaluate accuracy.
+- Building predictive models and evaluate to improve accuracy.
 - Deploying model to front-end user interface.
 ---
 ### 🎯 Goal
