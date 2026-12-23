@@ -33,6 +33,7 @@ Personally, **i believe Jesus is God, our Lord, and Saviour**.
   - JS: Atleast once in a week
   - HTML: Rarely
   - Lua: Daily
+  - Nix: Daily
 ---
 ### 🔬 Project
 - Working on answer and solve business problems from my family members.
@@ -51,18 +52,20 @@ then continue master degree in USA MIT Master of Business Analystics.
   - Data Analyst
 - Be able to feed my family.
 ---
-### 📡 Looking For
+### 📡 Looking To
 - Collaboration.
 - Projects contribution.
 - Create connections.
 - Introducing non-tech to use modern technology efficiently.
 ---
-### Key Takeaway
+### 🗝️ Key Takeaway
 - **JESUS IS THE KING AND HE'S COMING BACK SOON! Believe in him, and you WILL produce fruit NATURALLY. By him you're saved no matter what.**
 - *Education happens from curiosity and interests.*
 - *People live different life,
 therefore they do not have to compare with anyone.*
 - *Talent & Genius are not prime reason of succession.*
+- *Discipline & Obsession pair together should lead to success.*
+- *When you're the best, that just means you're in wrong place.*
 <div align="center">
 
 # Jesus love you and you aren't too far gone!
