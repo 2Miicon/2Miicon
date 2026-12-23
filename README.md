@@ -1,6 +1,6 @@
 <div align="center">
   
-# Hi there 👋! I'm Gus.
+# Hi there! 👋
   
 </div>
 
@@ -13,8 +13,8 @@
 ---
 ### 👀 About me
 - **Introducing**
-  Hi, I'm Gus, a undergraduate student, studying in Thailand high school.
-Personally, i believe Jesus is God, our Lord, and Saviour.
+  Hi, I'm Gus, a undergraduate student studying in Thailand high school.
+Personally, **i believe Jesus is God, our Lord, and Saviour**.
 - **Passion**
   I'm interested in machine learning, data science and solving problems with theory & knowledge.
 - **Study**
@@ -60,12 +60,12 @@ then continue master degree in USA MIT Master of Business Analystics.
 ### Key Takeaway
 - **JESUS IS THE KING AND HE'S COMING BACK SOON! Believe in him, and you WILL produce fruit NATURALLY. By him you're saved no matter what.**
 - *Education happens from curiosity and interests.*
-- *People live different life*,
-**therefore** *they do not have to compare with anyone.*
+- *People live different life,
+therefore they do not have to compare with anyone.*
 - *Talent & Genius are not prime reason of succession.*
 <div align="center">
 
-# JESUS LOVE YOU. YOU AREN'T TOO FAR GONE.
+# Jesus love you and you aren't too far gone!
 
 </div>
 
