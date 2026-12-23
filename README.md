@@ -36,7 +36,7 @@ Personally, **i believe Jesus is God, our Lord, and Saviour**.
   - Nix: Daily
 ---
 ### 🔬 Project
-- Working on answer and solve business problems from my family members.
+- Working on answer and solve business problems.
 - Building predictive models and evaluate to improve accuracy.
 - Deploying model to front-end user interface.
 ---
@@ -59,7 +59,7 @@ then continue master degree in USA MIT Master of Business Analystics.
 - Introducing non-tech to use modern technology efficiently.
 ---
 ### 🗝️ Key Takeaway
-- **JESUS IS THE KING AND HE'S COMING BACK SOON! Believe in him, and you WILL produce fruit NATURALLY. By him you're saved no matter what.**
+- **Jesus is king, and he's coming back soon! Believe in him, and you will produce fruit NATURALLY. By him our sin is paid. ❤️‍🩹✝️.**
 - *Education happens from curiosity and interests.*
 - *People live different life,
 therefore they do not have to compare with anyone.*
